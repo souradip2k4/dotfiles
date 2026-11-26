@@ -1,0 +1,82 @@
+{
+  "makefile.configureOnOpen": true,
+  "antigravity.marketplaceExtensionGalleryServiceURL": "",
+  "chat.fontSize": 15,
+  "editor.fontSize": 16,
+  "editor.mouseWheelZoom": true,
+  "editor.wordWrap": "on",
+  "editor.rulers": [100],
+  "workbench.colorCustomizations": {
+    "editorRuler.foreground": "#80808040",
+  },
+  "editor.fontFamily": "'JetBrainsMono Nerd Font', Consolas, monospace",
+  "editor.fontLigatures": true,
+  "editor.formatOnSave": true,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": "active",
+  // "editor.tabSize": 4,
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true,
+  },
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.quickSuggestionsDelay": 100,
+  "window.zoomLevel": 1,
+  "emmet.excludeLanguages": ["markdown", "php"],
+  "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font",
+  "terminal.integrated.gpuAcceleration": "on",
+  "terminal.integrated.fontSize": 16,
+  "redhat.telemetry.enabled": false,
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit",
+  },
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "js/ts.updateImportsOnFileMove.enabled": "always",
+  "[go]": {
+    "editor.defaultFormatter": "golang.go",
+  },
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+  },
+  "[terraform]": {
+    "editor.defaultFormatter": "hashicorp.terraform",
+  },
+  "notebook.formatOnSave.enabled": true,
+  "python.analysis.typeCheckingMode": "standard",
+  "python.languageServer": "Pylance",
+  "python.analysis.autoImportCompletions": true,
+  "workbench.activityBar.compact": true,
+  "workbench.editor.enablePreview": false,
+  "workbench.iconTheme": "material-icon-theme",
+  "js/ts.experimental.useTsgo": true,
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+  "material-code.primaryColor": "#345988",
+  "workbench.editorAssociations": {
+    "*.copilotmd": "vscode.markdown.preview.editor",
+    "{git,gitlens,chat-editing-snapshot-text-model,copilot,git-graph,git-graph-3}:/**/*.qrc": "default",
+    "*.qrc": "qt-core.qrcEditor",
+  },
+  "qt-core.additionalQtPaths": [
+    {
+      "name": "Qt-5.15.19-linux-g++-x86_64_from_PATH",
+      "path": "/usr/bin/qmake",
+    },
+  ],
+  "claudeCode.preferredLocation": "panel",
+  "claudeCode.hideOnboarding": true,
+}

@@ -1,0 +1,19 @@
+hl.monitor({
+    output = "",
+    scale = 1.25
+})
+
+-- Force Chrome to be 90% transparent so Hyprland can apply the blur background
+hl.window_rule({
+    match = { class = "^(google-chrome|org.kde.dolphin)$" }, 
+    opacity = "0.9 override 1 override" 
+})
+
+
+
+-- Force kitty terminal to be transparent even when running editors or dashboards
+
+-- hl.window_rule({
+--     match = { class = "^(kitty)$" }, 
+--     opacity = "0.85 override 0.85 override" 
+-- })
